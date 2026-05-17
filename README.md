@@ -1,0 +1,2 @@
+# zzz_agri_cross_modal
+基于开源项目的农业方向跨模态项目
